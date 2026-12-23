@@ -18,6 +18,7 @@
 - Kolya080808: <https://github.com/Kolya080808/kriper2004-arg>. Отсюда покадровый разбор «конца» и список проверок факторизации.
 - arwix, «Я зашёл на сервер из ARG Крипера2004»: <https://www.youtube.com/watch?v=Nqf51-WJJDk>
 - arwix, «Нам осталось только ждать…»: <https://youtu.be/lDrVBfP4MbE>
+- «Вселенная 204» (flefteam), раздел «Конец»: <https://kreeper.2004.flefteam.com/#/konec>. Сводка теорий из чата с пометками «разгадано / открыто / проверили, не то» и ссылками на сообщения.
 - kripershifer1, пост №66 со словами Влада Кунякина: <https://t.me/kripershifer1/66>
 
 ## Криптография
